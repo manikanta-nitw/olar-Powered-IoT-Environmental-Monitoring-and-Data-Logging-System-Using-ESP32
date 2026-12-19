@@ -2,6 +2,8 @@
 
 # Solar-powered IoT field station · ESP32
 
+[Manikanta Mommileti](https://github.com/manikanta-nitw)  ·  [Project directory](https://github.com/manikanta-nitw#project-directory)
+
 **Can you still check soil and weather conditions when the network is down?** I designed this station to show readings on the device and save a history on an SD card. The ESP32 sketch handles those two jobs locally.
 
 [Open the firmware](https://github.com/manikanta-nitw/olar-Powered-IoT-Environmental-Monitoring-and-Data-Logging-System-Using-ESP32/blob/main/esp32_main.ino) · [Inspect the circuit](./images/Solar_ckt_Diagram.jpg) · [Explore the web dashboard](./index.html) · [Present in 90 seconds](#present-in-90-seconds)
